@@ -1,6 +1,9 @@
 # @tradejs/strategy-gartley
 
-TradeJS strategy plugin providing `Gartley`.
+Gartley looks for a reversal from a five-point pattern with specific Fibonacci
+ratios. It waits for price to break the level marked by point B.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/gartley).
 
 ## Strategy overview
 
